@@ -12,9 +12,22 @@
 | `lab4` | Лабораторная работа № 4. Организация Python-проекта |
 | `lab5` | Лабораторная работа № 5. Объектно-ориентированное программирование в Python |
 | `lab6` | Лабораторная работа № 6. Разработка GUI-приложений на PyQt6 |
+| `lab7` | Лабораторная работа № 7. Качество и надёжность Python-кода |
 
-В папках `lab5` и `lab6` вместе с отчётом лежат исходные коды проектов:
-`vehicle_project` и `task_manager` соответственно.
+В папках `lab5`, `lab6` и `lab7` вместе с отчётом лежат исходные коды
+проектов: `vehicle_project`, `task_manager` и `code_quality_lab`
+соответственно.
+
+## Проверка проекта code_quality_lab (лабораторная работа № 7)
+
+```bash
+cd lab7/code_quality_lab
+python -m venv .venv
+.venv\Scripts\activate
+python -m pip install -r requirements.txt
+ruff check .
+python -m pytest
+```
 
 ## Запуск проекта «Менеджер задач» (лабораторная работа № 6)
 
